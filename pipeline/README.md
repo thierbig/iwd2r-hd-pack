@@ -44,6 +44,7 @@ pipeline/
   area_upscale_seedvr2.py  overlapping-crop SeedVR2 7B INT8 + PST upscale of an exported area map to 4x
   area_review_sheets.py    old-vs-new review sheets for an upscaled area map (1x/2x/4x spots)
   portrait_inventory.py  IWD2 portrait ledger -> experiments/portraits.{json,md}
+  portrait_pack.py   all 83 portrait pack (IWD:EE/artist sources + SeedVR2 fall-throughs) -> pack/portraits/
   tests/  unit tests against the installed game data
 ```
 
