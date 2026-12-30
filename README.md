@@ -17,7 +17,7 @@ An HD art pack for [iwd2r](https://github.com/thierbig/iwd2r), the source port o
 | **Interface** | Done: panels, buttons, icons, item and spell pictures, stone borders, overview maps, at 4x | |
 | **Area maps** | Done: all 105 maps, at 4x, for every area of the game | |
 | **Creatures** | 18 monsters and 22 of about 110 sets of people and armour redrawn in HD; nearly all others smoother, enlarged by rule without AI | Real HD detail for the other people, armour and monsters |
-| **Movies** | Intro, middle and end play in 1080p widescreen; the intro is the new, sharper version | Sharper versions of the middle and the end ([#38](https://github.com/thierbig/iwd2r-hd-pack/issues/38)) |
+| **Movies** | Done: intro, middle and end in 1080p widescreen, the credits in 1920x960 | |
 | **Spell effects** | Just started | Glows, projectiles, explosions |
 | **Lighting maps, moving scenery** | Not started | See the visual target below |
 
