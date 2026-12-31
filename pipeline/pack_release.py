@@ -59,7 +59,7 @@ PARTS = {
     "creatures": ("Creatures and effects", lambda n: "People, monsters, items on the ground, spells.", "creatures", None, {".I2C": b"I2C"}),
     "interface": ("Interface", lambda n: "Panels, buttons, icons, item and spell pictures.", "hd/ui", "ui", {".HDM": b"HDU1", ".HDB": b"HDU1"}),
     "portraits": ("Portraits", lambda n: "The faces of your party, large and small.", "hd/portraits", "portraits", {".BMP": b"BM", ".md": b""}),
-    "chapters": ("Chapter screens", lambda n: "The pictures between the chapters, in 16:9.", "hd/chapters", "chapters", {".png": b"\x89PNG"}),
+    "chapters": ("Chapter screens", lambda n: "The films between the chapters, in 16:9.", "hd/chapters", "chapters", {".png": b"\x89PNG", ".mpg": b"\0\0\1"}),
     "movies": ("Movies", lambda n: "Intro, middle, end and credits in 1080p.", "hd/movies", "movies", {".mpg": b"\0\0\1"}),
 }
 

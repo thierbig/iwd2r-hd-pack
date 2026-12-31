@@ -41,6 +41,7 @@ class Release(unittest.TestCase):
             self.put("creatures/C%02d.I2C" % i, art(b"I2C2", "creature %d" % i, 1000 + i))
         self.put("creatures/TWIN.I2C", art(b"I2C2", "creature 3", 1003))
         self.put("hd/movies/END.mpg", art(b"\0\0\1\xba", "end", 3000))
+        self.put("hd/chapters/GUICHP1B.mpg", art(b"\0\0\1\xba", "chapter", 3000))
         self.key = os.path.join(self.root, "key.pem")
         subprocess.run(["openssl", "genpkey", "-algorithm", "ed25519", "-out", self.key], check=True, stderr=subprocess.DEVNULL)
 
@@ -102,7 +103,7 @@ class Release(unittest.TestCase):
         self.assertEqual(self.unpacked(["1"], "maps"), self.folder("hd/areas"))
         self.assertEqual(self.unpacked(["1"], "creatures"), self.folder("creatures"))
         # Two maps fit into one bundle; the creature that is there twice goes once.
-        self.assertEqual(self.sizes("1"), {"maps-1-1.pack": 10000, "maps-1-2.pack": 5000, "creatures-1-1.pack": 10045, "creatures-1-2.pack": 10145, "movies-1-1.pack": 3000})
+        self.assertEqual(self.sizes("1"), {"maps-1-1.pack": 10000, "maps-1-2.pack": 5000, "chapters-1-1.pack": 3000, "creatures-1-1.pack": 10045, "creatures-1-2.pack": 10145, "movies-1-1.pack": 3000})
         part = self.index("1")["creatures"]
         self.assertEqual((part["files"], part["bytes"], part["download"], part["version"], part["folder"]), (21, 21193, 20190, 1, "creatures"))
 
