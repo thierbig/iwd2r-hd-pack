@@ -6,22 +6,25 @@ An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd
 
 *The same moment in the game, the original look on the left of the line and the pack on the right. [Download the one-minute video](pack/review/readme/original-vs-hd.mp4?raw=true) (9 MB), or see the [pictures](#pictures) below.*
 
-## Status (29 December 2026)
+## Get it
 
-**In progress, and already running in the game. There is no download yet:** the first one comes with iwd2r's first public release.
+**You don't have to download anything here.** [iwd2r](https://github.com/thierbig/iwd2r/releases/latest)'s launcher fetches the pack, checks it and keeps it up to date. It is about 17 GB on your disk. An update only fetches what changed.
 
-| Art | State | What is left |
+## What is in it (31 December 2026)
+
+| Art | State | Still to come |
 |---|---|---|
-| **Portraits** | Done: all 83, large and small | |
-| **Chapter screens** | Done: all 7, in 16:9 | |
-| **Interface** | Done: panels, buttons, icons, item and spell pictures, stone borders, overview maps, at 4x | |
-| **Area maps** | Done: all 105 maps, at 4x, for every area of the game | |
-| **Creatures** | 18 monsters and 22 of about 110 sets of people and armour redrawn in HD; nearly all others smoother, enlarged by rule without AI | Real HD detail for the other people, armour and monsters |
-| **Movies** | Done: intro, middle and end in 1080p widescreen, the credits in 1920x960 | |
-| **Spell effects** | Just started | Glows, projectiles, explosions |
-| **Lighting maps, moving scenery** | Not started | See the visual target below |
+| **Area maps** | All 105, for every area of the game, at 4x | |
+| **Interface** | Panels, buttons, icons, item and spell pictures, stone borders, overview maps, at 4x | |
+| **Portraits** | All 83, large and small | |
+| **Chapter films** | 7 new painted films that show what the narrator tells | |
+| **Movies** | Intro, middle and end in 1080p widescreen, the credits in 1920x960 | |
+| **Monsters** | 98 redrawn in HD | 36 more |
+| **People and armour** | 40 of 111 sets redrawn in HD | The other 71; until then they are the original's, smoothed |
+| **Spell effects** | | 299 glows, projectiles and explosions; only the ones that look better go in |
+| **Lighting** | | Next: see the visual target below |
 
-The first release waits for all maps, creatures, interface art and movies. The plan is in iwd2r's [docs/hd-plan.md](https://github.com/thierbig/iwd2r/blob/main/docs/hd-plan.md).
+The plan is in iwd2r's [docs/hd-plan.md](https://github.com/thierbig/iwd2r/blob/main/docs/hd-plan.md).
 
 ## Pictures
 
@@ -45,7 +48,7 @@ All taken in the running game at 1440p: the original look on the left, the pack 
 ![A fight in Targos from afar and up close, original and HD](pack/review/readme/fight.webp)
 *Goblins in Targos, from afar and up close.*
 
-People, armour and most monsters are still waiting for their real HD redraw; many of the figures above are only smoothed.
+These pictures are older than most of the HD people and monsters; many of the figures in them are only smoothed.
 
 ## Helping
 
@@ -56,23 +59,23 @@ To see a pack you have built in the game, set `HD Pack` and `Creature Pack` in `
 ## What this is, and what it is not
 
 - **A fan work.** The pack is derived from Icewind Dale II's art, which belongs to its rights holders. It is free, not for sale, and only useful with your own copy of the game.
-- **Separate from iwd2r.** iwd2r is code only and contains no game art. This pack is a separate, optional download; iwd2r's launcher will offer it.
+- **Separate from iwd2r.** iwd2r is code only and contains no game art. This pack is a separate, optional download, which iwd2r's launcher fetches.
 - **Optional, with a fallback.** iwd2r loads HD assets from the pack where they exist and uses the original art everywhere else.
 
 ## Visual target: Pillars of Eternity II
 
 The bar is Pillars of Eternity II: Deadfire's look, not just a sharper original. So the pack is meant to become more than larger pixels:
 
-- **Upscaled art**: interface, portraits, area maps, creatures and movies. This is the part being made now.
+- **Upscaled art**: interface, portraits, area maps, creatures and movies. This is the part in the pack now.
 - **Depth and normal maps** for the area art and the sprites, from AI depth and normal estimation touched up by hand. They are what let iwd2r's lighting (torches, spells, day and night, shadows) reach the scene and the characters the way Deadfire's does.
 - **Animated overlays** where scenery should move: water, foliage, fog.
 
-Characters stay 2D, lit through their normal maps; true 3D models are out of scope. The engine side is in iwd2r's [HD plan](https://github.com/thierbig/iwd2r/blob/main/docs/hd-plan.md#visual-target-pillars-of-eternity-ii).
+Characters in this pack stay 2D, lit through their normal maps. A second pack with 3D models is an idea for later. The engine side is in iwd2r's [HD plan](https://github.com/thierbig/iwd2r/blob/main/docs/hd-plan.md#visual-target-pillars-of-eternity-ii).
 
 ## Layout
 
 - `pipeline/`: the maintainers' tooling that produces the pack: extracting the original assets from a copy of the game, upscaling them, and rebuilding them in the formats the engine loads. Players never run it: they download the finished pack, and nothing is upscaled on their machine. The hard part is BAM handling: palettes, animation frames, shadows and colour-key transparency all have to survive the upscale.
-- `pack/`: the finished portraits (`pack/portraits/`) and interface art (`pack/ui/`). The 4x maps are too large for the repository and are attached to releases, linked from the pull request that delivered them.
+- `pack/`: the finished portraits (`pack/portraits/`) and interface art (`pack/ui/`). The maps, creatures and films are too large for the repository; they are in the [releases](https://github.com/thierbig/iwd2r-hd-pack/releases), as signed bundles made for the launcher.
   `pack/review/` holds comparison sheets: any image made from the game's art goes under `pack/`, never under `pipeline/`.
 
 ## Prior art
@@ -86,8 +89,8 @@ Projects that already solved much of this for other Infinity Engine games. Study
 ## Credits
 
 - **[bartschneider](https://github.com/bartschneider)**: the Targos maps, the interface art, the portrait set, and much of the upscaling pipeline.
-- **smeagolheart**: the widescreen movies and the 16:9 chapter screens ([#3](https://github.com/thierbig/iwd2r-hd-pack/issues/3)).
-- **[b5635](https://github.com/b5635/pst-ee-forever-assets)**, author of PST:EE Forever: the 18 HD monsters.
+- **smeagolheart**: the widescreen movies and the first 16:9 chapter screens ([#3](https://github.com/thierbig/iwd2r-hd-pack/issues/3)).
+- **[b5635](https://github.com/b5635/pst-ee-forever-assets)**, author of PST:EE Forever: 18 of the HD monsters.
 - **Beamdog**: 59 portraits, from Icewind Dale: Enhanced Edition. **Justin Sweet**: the original paintings behind others. Each portrait's source is in [pack/portraits/manifest.json](pack/portraits/manifest.json).
 
 ## Licence
