@@ -1,6 +1,6 @@
-# iwd2r HD pack
+# HD pack for Icewind Dale II Resurrected
 
-An HD art pack for [iwd2r](https://github.com/thierbig/iwd2r), the source port of Icewind Dale II: upscaled maps, creatures, interface, portraits and movies, made with AI upscalers and hand-written rules, and checked in the running game.
+An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd2r) (iwd2r), the source port of Icewind Dale II: upscaled maps, creatures, interface, portraits and movies, made with AI upscalers and hand-written rules, and checked in the running game.
 
 [![The same moment in Targos: the original look on the left of the moving line, the HD pack on the right](pack/review/readme/compare.webp)](pack/review/readme/original-vs-hd.mp4?raw=true)
 
