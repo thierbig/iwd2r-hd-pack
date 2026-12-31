@@ -47,8 +47,8 @@ FIRST = b"iwd2r-signature-1 "
 DER = bytes.fromhex("302a300506032b6570032100")
 # The oldest launcher that can read this, and the oldest iwd2r that shows the
 # files. Raise them when the lists or the art's formats change.
-OLDEST_LAUNCHER = "0.1.0"
-OLDEST_GAME = "0.1.0"
+OLDEST_LAUNCHER = "0.0.20"
+OLDEST_GAME = "0.0.20"
 BUNDLE = 1_000_000_000  # GitHub takes files below 2 GiB
 BLOCK = 1 << 20
 
@@ -60,7 +60,7 @@ PARTS = {
     "interface": ("Interface", lambda n: "Panels, buttons, icons, item and spell pictures.", "hd/ui", "ui", {".HDM": b"HDU1", ".HDB": b"HDU1"}),
     "portraits": ("Portraits", lambda n: "The faces of your party, large and small.", "hd/portraits", "portraits", {".BMP": b"BM", ".md": b""}),
     "chapters": ("Chapter screens", lambda n: "The pictures between the chapters, in 16:9.", "hd/chapters", "chapters", {".png": b"\x89PNG"}),
-    "movies": ("Movies", lambda n: "Intro, middle and end in 1080p.", "hd/movies", "movies", {".mpg": b"\0\0\1"}),
+    "movies": ("Movies", lambda n: "Intro, middle, end and credits in 1080p.", "hd/movies", "movies", {".mpg": b"\0\0\1"}),
 }
 
 
