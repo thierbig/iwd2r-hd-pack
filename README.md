@@ -19,8 +19,8 @@ An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd
 | **Portraits** | All 83 of your party, large and small, and 1,035 faces of the people you talk to (iwd2r 0.1.2 or newer) | |
 | **Chapter films** | 7 new painted films that show what the narrator tells | |
 | **Movies** | Intro, middle and end in 1080p widescreen, the credits in 1920x960 | |
-| **Monsters** | 98 redrawn in HD | 36 more |
-| **People and armour** | 40 of 111 sets redrawn in HD | The other 71; until then they are the original's, smoothed |
+| **Monsters** | 121 redrawn in HD | Nothing: three came out no better and stay smoothed |
+| **People and armour** | 51 of 106 sets redrawn in HD | The other 55; until then they are the original's, smoothed |
 | **Spell effects** | | 299 glows, projectiles and explosions; only the ones that look better go in |
 | **Lighting** | | Next: see the visual target below |
 
