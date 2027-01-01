@@ -16,7 +16,7 @@ An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd
 |---|---|---|
 | **Area maps** | All 105, for every area of the game, at 4x | |
 | **Interface** | Panels, buttons, icons, item and spell pictures, stone borders, overview maps, at 4x | |
-| **Portraits** | All 83, large and small | |
+| **Portraits** | All 83 of your party, large and small, and 1,035 faces of the people you talk to (iwd2r 0.1.2 or newer) | |
 | **Chapter films** | 7 new painted films that show what the narrator tells | |
 | **Movies** | Intro, middle and end in 1080p widescreen, the credits in 1920x960 | |
 | **Monsters** | 98 redrawn in HD | 36 more |
@@ -89,7 +89,7 @@ Projects that already solved much of this for other Infinity Engine games. Study
 ## Credits
 
 - **[bartschneider](https://github.com/bartschneider)**: the Targos maps, the interface art, the portrait set, and much of the upscaling pipeline.
-- **smeagolheart**: the widescreen movies and the first 16:9 chapter screens ([#3](https://github.com/thierbig/iwd2r-hd-pack/issues/3)).
+- **smeagolheart**: the 1,035 portraits of the people you talk to, the widescreen movies and the first 16:9 chapter screens ([#3](https://github.com/thierbig/iwd2r-hd-pack/issues/3)).
 - **[b5635](https://github.com/b5635/pst-ee-forever-assets)**, author of PST:EE Forever: 18 of the HD monsters.
 - **Beamdog**: 59 portraits, from Icewind Dale: Enhanced Edition. **Justin Sweet**: the original paintings behind others. Each portrait's source is in [pack/portraits/manifest.json](pack/portraits/manifest.json).
 
