@@ -17,10 +17,10 @@ An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd
 | **Area maps** | All 105, for every area of the game, at 4x | |
 | **Interface** | Panels, buttons, icons, item and spell pictures, stone borders, overview maps, at 4x | |
 | **Portraits** | All 83 of your party, large and small, and 1,035 faces of the people you talk to (iwd2r 0.1.2 or newer) | |
-| **Chapter films** | 7 new painted films that show what the narrator tells | |
+| **Chapter films** | 7 new painted films that show what the narrator tells; the game's Settings can bring back the original's pictures (iwd2r 0.1.5 or newer) | |
 | **Movies** | Intro, middle and end in 1080p widescreen, the credits in 1920x960 | |
 | **Monsters** | 121 redrawn in HD | Nothing: three came out no better and stay smoothed |
-| **People and armour** | 100 of 106 sets redrawn in HD | The other 6; until then they are the original's, smoothed |
+| **People and armour** | All 106 sets redrawn in HD | |
 | **AI voices** (untick them if you don't want them) | About 4,600 lines the original leaves silent, by smeagolheart; the original's recordings stay (iwd2r 0.1.4 or newer) | |
 | **Spell effects** | | 299 glows, projectiles and explosions; only the ones that look better go in |
 | **Lighting** | | Next: see the visual target below |
