@@ -60,8 +60,14 @@ PARTS = {
     "interface": ("Interface", lambda n: "Panels, buttons, icons, item and spell pictures.", "hd/ui", "ui", {".HDM": b"HDU1", ".HDB": b"HDU1"}),
     "portraits": ("Portraits", lambda n: "The faces of your party and of the people you talk to.", "hd/portraits", "portraits", {".BMP": b"BM", ".md": b"", ".txt": b"#"}),
     "chapters": ("Chapter screens", lambda n: "The films between the chapters, in 16:9.", "hd/chapters", "chapters", {".png": b"\x89PNG", ".mpg": b"\0\0\1"}),
+    "voices": ("AI voices", lambda n: "Made with AI, for %s lines the original leaves silent." % format(n // 100 * 100, ","), "hd/voices", "voices", {".wav": b"OggS", ".txt": b"#"}),
     "movies": ("Movies", lambda n: "Intro, middle, end and credits in 1080p.", "hd/movies", "movies", {".mpg": b"\0\0\1"}),
 }
+
+
+# Only for who marks them (launchers from 0.1.4 on), and the oldest game that
+# can use them.
+OPTIONAL = {"voices": "0.1.4"}
 
 
 def fail(text):
@@ -193,6 +199,8 @@ def pack_part(part, files, old, args, number, address):
              "version": number if changed else before["version"], "game": OLDEST_GAME if changed else before["game"],
              "files": len(files), "bytes": sum(sizes.values()), "download": sum(size_of.values()),
              "list": {"name": address + listed, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}}
+    if part in OPTIONAL:
+        entry.update(optional=True, game=OPTIONAL[part])
     known = set(old.files.get(part, {}).values())
     update = sum(size for digest, size in size_of.items() if digest not in known)
     print("%-10s %5d files, %8s, %s; to upload: %s in %d bundles" % (

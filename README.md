@@ -1,6 +1,6 @@
 # HD pack for Icewind Dale II Resurrected
 
-An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd2r) (iwd2r), the source port of Icewind Dale II: upscaled maps, creatures, interface, portraits and movies, made with AI upscalers and hand-written rules, and checked in the running game.
+An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd2r) (iwd2r), the source port of Icewind Dale II: upscaled maps, creatures, interface, portraits and movies, made with AI upscalers and hand-written rules, and checked in the running game. AI voices for the lines the game leaves silent are an optional part.
 
 [![The same moment in Targos: the original look on the left of the moving line, the HD pack on the right](pack/review/readme/compare.webp)](pack/review/readme/original-vs-hd.mp4?raw=true)
 
@@ -10,7 +10,7 @@ An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd
 
 **You don't have to download anything here.** [iwd2r](https://github.com/thierbig/iwd2r/releases/latest)'s launcher fetches the pack, checks it and keeps it up to date. It is about 17 GB on your disk. An update only fetches what changed.
 
-## What is in it (31 December 2026)
+## What is in it (1 January 2027)
 
 | Art | State | Still to come |
 |---|---|---|
@@ -20,7 +20,8 @@ An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd
 | **Chapter films** | 7 new painted films that show what the narrator tells | |
 | **Movies** | Intro, middle and end in 1080p widescreen, the credits in 1920x960 | |
 | **Monsters** | 121 redrawn in HD | Nothing: three came out no better and stay smoothed |
-| **People and armour** | 51 of 106 sets redrawn in HD | The other 55; until then they are the original's, smoothed |
+| **People and armour** | 100 of 106 sets redrawn in HD | The other 6; until then they are the original's, smoothed |
+| **AI voices** (off unless you tick them) | About 4,600 lines the original leaves silent, by smeagolheart; the original's recordings stay (iwd2r 0.1.4 or newer) | |
 | **Spell effects** | | 299 glows, projectiles and explosions; only the ones that look better go in |
 | **Lighting** | | Next: see the visual target below |
 
@@ -89,10 +90,10 @@ Projects that already solved much of this for other Infinity Engine games. Study
 ## Credits
 
 - **[bartschneider](https://github.com/bartschneider)**: the Targos maps, the interface art, the portrait set, and much of the upscaling pipeline.
-- **smeagolheart**: the 1,035 portraits of the people you talk to, the widescreen movies and the first 16:9 chapter screens ([#3](https://github.com/thierbig/iwd2r-hd-pack/issues/3)).
+- **smeagolheart**: the AI voices, made with [Breeze TTS 2](https://huggingface.co/BreezeBlue/Breeze-TTS-2) by BreezeBlue (most from scratch, those of characters who already speak in the original after their own recordings); the 1,035 portraits of the people you talk to, the widescreen movies and the first 16:9 chapter screens ([#3](https://github.com/thierbig/iwd2r-hd-pack/issues/3)).
 - **[b5635](https://github.com/b5635/pst-ee-forever-assets)**, author of PST:EE Forever: 18 of the HD monsters.
 - **Beamdog**: 59 portraits, from Icewind Dale: Enhanced Edition. **Justin Sweet**: the original paintings behind others. Each portrait's source is in [pack/portraits/manifest.json](pack/portraits/manifest.json).
 
 ## Licence
 
-The pipeline code in `pipeline/` is MIT-licensed (see `LICENSE`). The art in `pack/` is derived from the game's own art and is offered as a fan work only; it carries no licence beyond that.
+The pipeline code in `pipeline/` is MIT-licensed (see `LICENSE`). The art in `pack/` is derived from the game's own art and is offered as a fan work only; it carries no licence beyond that. The voices come under the Breeze TTS 2 Research and Non-Commercial License: not for sale, and not for imitating a real person.
