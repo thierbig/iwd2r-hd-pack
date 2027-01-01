@@ -65,9 +65,8 @@ PARTS = {
 }
 
 
-# Only for who marks them (launchers from 0.1.4 on), and the oldest game that
-# can use them.
-OPTIONAL = {"voices": "0.1.4"}
+# A part that the oldest game doesn't know yet, and the first one that does.
+SINCE = {"voices": "0.1.4"}
 
 
 def fail(text):
@@ -165,6 +164,7 @@ def pack_part(part, files, old, args, number, address):
         listed = os.path.basename(before["list"]["name"])
         write(os.path.join(args.out, listed), read(os.path.join(args.before, listed)))
         print("%-10s %5d files, %8s, as before" % (part, len(files), size_text(before["bytes"])))
+        before.pop("optional", None)  # hd-5 had the voices only for who marked them
         return dict(before, list=dict(before["list"], name=address + listed)), {way for way, _, _ in places.values()}, False
 
     bundles = []  # [name, size]
@@ -199,8 +199,8 @@ def pack_part(part, files, old, args, number, address):
              "version": number if changed else before["version"], "game": OLDEST_GAME if changed else before["game"],
              "files": len(files), "bytes": sum(sizes.values()), "download": sum(size_of.values()),
              "list": {"name": address + listed, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}}
-    if part in OPTIONAL:
-        entry.update(optional=True, game=OPTIONAL[part])
+    if part in SINCE:
+        entry["game"] = SINCE[part]
     known = set(old.files.get(part, {}).values())
     update = sum(size for digest, size in size_of.items() if digest not in known)
     print("%-10s %5d files, %8s, %s; to upload: %s in %d bundles" % (

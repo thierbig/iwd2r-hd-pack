@@ -1,6 +1,6 @@
 # HD pack for Icewind Dale II Resurrected
 
-An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd2r) (iwd2r), the source port of Icewind Dale II: upscaled maps, creatures, interface, portraits and movies, made with AI upscalers and hand-written rules, and checked in the running game. AI voices for the lines the game leaves silent are an optional part.
+An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd2r) (iwd2r), the source port of Icewind Dale II: upscaled maps, creatures, interface, portraits and movies, made with AI upscalers and hand-written rules, and checked in the running game. AI voices speak the lines the game leaves silent; you can leave them out.
 
 [![The same moment in Targos: the original look on the left of the moving line, the HD pack on the right](pack/review/readme/compare.webp)](pack/review/readme/original-vs-hd.mp4?raw=true)
 
@@ -21,7 +21,7 @@ An HD art pack for [Icewind Dale II Resurrected](https://github.com/thierbig/iwd
 | **Movies** | Intro, middle and end in 1080p widescreen, the credits in 1920x960 | |
 | **Monsters** | 121 redrawn in HD | Nothing: three came out no better and stay smoothed |
 | **People and armour** | 100 of 106 sets redrawn in HD | The other 6; until then they are the original's, smoothed |
-| **AI voices** (off unless you tick them) | About 4,600 lines the original leaves silent, by smeagolheart; the original's recordings stay (iwd2r 0.1.4 or newer) | |
+| **AI voices** (untick them if you don't want them) | About 4,600 lines the original leaves silent, by smeagolheart; the original's recordings stay (iwd2r 0.1.4 or newer) | |
 | **Spell effects** | | 299 glows, projectiles and explosions; only the ones that look better go in |
 | **Lighting** | | Next: see the visual target below |
 
